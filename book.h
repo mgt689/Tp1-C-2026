@@ -1,14 +1,15 @@
+#include <string>
 
 class book{
     public:
-    
+    book()
 
     private:
-    std::string title ;
-    std::string author ;
-    std::string language ;
-    std::string sort_of ;
-    date publication_date ;
-    int ISBN
-    std::vector id_borrowers
+    std::string title_;
+    std::string author_;
+    std::string language_;
+    std::string sort_of_;
+    Date publication_date_;
+    std::string ISBN_;
+    std::vector id_borrowers_;
 }
