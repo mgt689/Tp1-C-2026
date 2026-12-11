@@ -1,0 +1,10 @@
+build/
+bin/
+*.exe
+*.obj
+*.pdb
+.vs/
+x64/
+Debug/
+Release/
+*.vcxproj.user
