@@ -4,7 +4,8 @@
 
 int main() {
     Library library;
-
+    Date testdate(07, 02, 2006);
+    std::cout << " ta date d'anniversaire " << testdate << std::endl;
     // TODO - Avancer petit à petit et compiler après chaque étape :
     //
     // 1. Tester Date : dates valides, dates invalides et année bissextile.

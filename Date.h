@@ -2,31 +2,59 @@
 #define DATE_H
 
 #include <iostream>
+#include <string>
 
-// TODO : représenter une date avec un jour, un mois et une année.
-// Les méthodes de Date.cpp doivent vérifier qu'une date existe vraiment.
 class Date {
 public:
-    // TODO : écrire le constructeur et choisir comment signaler une date invalide.
-    Date(int month, int day, int year);
+    // Constructeur avec paramètres par défaut
+    Date(int month = 1, int day = 1, int years = 1);
 
-    // TODO : écrire les accesseurs simples.
-    int getMonth() const;
-    int getDay() const;
-    int getYear() const;
-    bool isValid() const;
+    // Getters (const)
+    int month() const;
+    int day() const;
+    int years() const;
+
+    // Setters
+    void updateMonth(int new_month);
+    void updateDay(int new_day);
+    void updateYears(int new_years);
+
+    // Méthodes métier
+    int dayOfYear() const;
+    Date nextDay() const;
+
+    // Opérateurs de comparaison
+    bool operator==(const Date& other) const;
+    bool operator!=(const Date& other) const;
+    bool operator<(const Date& other) const;
+    bool operator>(const Date& other) const;
+    bool operator<=(const Date& other) const;
+    bool operator>=(const Date& other) const;
+
+    // Opérateurs arithmétiques
+    Date operator+(int days) const;
+    Date operator-(int days) const;
+    Date& operator+=(int days);
+    Date& operator-=(int days);
+
+    // Opérateurs d'incrémentation et décrémentation
+    Date& operator++();    // Préfixe : ++date
+    Date& operator--();    // Préfixe : --date
+    Date operator++(int);  // Postfixe : date++
+    Date operator--(int);  // Postfixe : date--
 
 private:
     int month_;
     int day_;
-    int year_;
+    int years_;
 };
 
-// TODO : utiliser ces aides pour vérifier les dates, notamment les années bissextiles.
-bool isLeapYear(int year);
-int daysInMonth(int month, int year);
+// Fonctions libres (utilitaires et opérateurs symétriques / I/O)
+bool is_leap_year(int year);
+bool is_date(int month, int day, int year);
+int get_days_in_month(int month, int year);
+std::string to_string(const Date& d);
+Date operator+(int days, const Date& date);
+std::ostream& operator<<(std::ostream& os, const Date& d);
 
-// TODO : afficher la date dans un format lisible.
-std::ostream& operator<<(std::ostream& os, const Date& date);
-
-#endif
+#endif // DATE_H
