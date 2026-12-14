@@ -132,16 +132,20 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Author.cpp" />
+    <ClCompile Include="Bibliotheque.cpp" />
     <ClCompile Include="book.cpp" />
     <ClCompile Include="Date.cpp" />
     <ClCompile Include="Emprunt.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="Reader.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Author.h" />
+    <ClInclude Include="Bibliotheque.h" />
     <ClInclude Include="book.h" />
     <ClInclude Include="Date.h" />
     <ClInclude Include="Emprunt.h" />
+    <ClInclude Include="Reader.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

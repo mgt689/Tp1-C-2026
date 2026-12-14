@@ -3,6 +3,7 @@
 
 #include "Date.h"
 
+#include <iostream>
 #include <string>
 
 class Author {
@@ -21,5 +22,7 @@ private:
     std::string lastName_;
     Date birthDate_;
 };
+
+std::ostream& operator<<(std::ostream& os, const Author& author);
 
 #endif

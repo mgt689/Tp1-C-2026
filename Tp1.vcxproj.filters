@@ -30,6 +30,12 @@
     <ClCompile Include="main.cpp">
       <Filter>Fichiers sources</Filter>
     </ClCompile>
+    <ClCompile Include="Bibliotheque.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Reader.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Author.h">
@@ -42,6 +48,12 @@
       <Filter>Fichiers d'en-tête</Filter>
     </ClInclude>
     <ClInclude Include="Emprunt.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="Bibliotheque.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="Reader.h">
       <Filter>Fichiers d'en-tête</Filter>
     </ClInclude>
   </ItemGroup>

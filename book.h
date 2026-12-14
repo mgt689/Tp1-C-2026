@@ -6,6 +6,7 @@
 
 #include <string>
 #include <vector>
+#include <iostream>
 
 class Book {
 public:
@@ -21,8 +22,12 @@ public:
     const Date& getPublicationDate() const;
     const std::string& getISBN() const;
     const std::vector<int>& getPreviousBorrowerIds() const;
+    bool isAvailable() const;
+    int getCurrentBorrowerId() const;
 
     void addPreviousBorrowerId(int id);
+    bool borrow(int readerId);
+    bool returnBook(int readerId);
 
 private:
     std::string title_;
@@ -32,6 +37,9 @@ private:
     Date publicationDate_;
     std::string ISBN_;
     std::vector<int> previousBorrowerIds_;
+    int currentBorrowerId_;
 };
+
+std::ostream& operator<<(std::ostream& os, const Book& book);
 
 #endif
